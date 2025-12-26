@@ -242,24 +242,17 @@ include "koneksi.php";
             filter: invert(1);
         }
 
-        body {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .footer {
-            margin-top: auto;
+        footer {
+            background-color: var(--bs-danger-bg-subtle);
             padding: 24px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
+            text-align: center;
         }
 
         .footer-icons {
             display: flex;
-            gap: 8px;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 6px;
         }
 
         .footer i.h2 {
@@ -607,7 +600,7 @@ include "koneksi.php";
         </div>
     </section>
 
-    <footer class="text-center bg-danger-subtle text-center">
+    <footer class="bg-danger-subtle">
         <div class="footer-icons">
             <a href="https:/www.instagram.com/udinusofficial">
                 <i class="bi bi-instagram h2 text-dark"></i></a>
@@ -616,7 +609,7 @@ include "koneksi.php";
             <a href="https://wa.me/+6281226821148">
                 <i class="bi bi-whatsapp h2 text-dark"></i></a>
         </div>
-        <div class="footer-text"> Damia Balqis Setyodhiyauddin &copy; 2025</div>
+        <div> Damia Balqis Setyodhiyauddin &copy; 2025</div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
